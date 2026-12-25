@@ -1,6 +1,6 @@
 # Bobot — a WhatsApp field-support agent gateway
 
-Bobot answers technicians' questions inside a small business's WhatsApp group. A technician on a job asks "what key blank fits a 2020 Ford Escape?", sends a photo of a lock, records a voice note or shoots a short video, and Bobot replies in the group. It runs in production for a 23-technician field-service crew.
+Bobot answers technicians' questions inside a small business's WhatsApp group. A technician on a job asks "what key blank fits a 2020 Ford Escape?", sends a photo of a lock, records a voice note or shoots a short video, and Bobot replies in the group. It ran in production in 2026 for a field-service company's technicians.
 
 This repository is the **gateway**: the part that sits next to the WhatsApp connection, decides whether a message is meant for the agent at all, turns photos, voice notes and videos into something a language model can read, and sends the reply. The answering "brain" (a tenant-scoped LLM service with the company's knowledge) is a separate private service, and this gateway calls it over HTTPS.
 
